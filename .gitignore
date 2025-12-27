@@ -1,0 +1,4 @@
+procx
+*.o
+*.out
+*.log
